@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="logButtons">#72147e</color>
+
+    <color name="play">#ff00c8</color>
+    <color name="options">#fb7813</color>
+
+    <color name="low">#94fc13</color>
+    <color name="medium">#d62ad0</color>
+    <color name="high">#04009a</color>
+
+    <color name="questionBg">#ffcf7f</color>
+    <color name="one">#fbf46d</color>
+    <color name="two">#74cae2</color>
+    <color name="three">#7df685</color>
+    <color name="four">#fe837e</color>
+
+    <color name="exit">#ff004d</color>
+
+    <!-- Missing standard Android template colors referenced by the original themes. -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+</resources>
